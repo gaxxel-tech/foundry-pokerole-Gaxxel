@@ -105,7 +105,7 @@ export class PokeroleActor extends Actor {
     }
 
     if (game.settings.get('pokerole', 'specialDefenseStat') === 'insight') {
-      system.hp.max = system.baseHp + Math.max(system.attributes.vitality.value,system.attributes.insight.value) + totalPassiveIncrease;
+      system.hp.max = system.baseHp + system.attributes.vitality.value + totalPassiveIncrease;
     } else {
       system.hp.max = system.baseHp + system.attributes.vitality.value + totalPassiveIncrease;
     };
